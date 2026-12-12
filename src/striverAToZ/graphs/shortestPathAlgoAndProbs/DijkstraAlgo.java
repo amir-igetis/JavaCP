@@ -2,7 +2,7 @@ package striverAToZ.graphs.shortestPathAlgoAndProbs;
 
 import java.util.*;
 
-public class DijkstrasAlgo {
+public class DijkstraAlgo {
 
 
     /// Question 3 and 4
